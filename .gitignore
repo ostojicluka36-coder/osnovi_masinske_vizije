@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE - PyCharm
+.idea/
+
+# Build
+build/
+install/
+log/
+
+# Dataset
+datasets/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+/literatura
+info
